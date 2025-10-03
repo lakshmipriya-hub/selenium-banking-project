@@ -1,0 +1,18 @@
+Q2:
+•	 Navigate to https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login.
+•	 Click Customer Login. 
+•	Choose Your Name as Hermoine Granger and Login. 
+•	Choose “1003”  in the drop down.
+•	Perform debit and credit transaction as above. Using calculation, Determine current balance of the account  after each transaction. Verify the current balance is tally with Balance section  in the Customer Homepage.
+
+Transaction:
+Amount	Transcation Type	Current Balance
+50000	Credit	
+3000	Debit	
+2000	Debit	
+5000	Credit	
+10000	Debit	
+15000	Debit	
+1500	Credit	
+
+      Balance Section:

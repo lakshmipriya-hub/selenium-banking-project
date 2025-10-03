@@ -1,0 +1,29 @@
+Technical Assesment Questions
+Instructions:
+•	Candidate need to write test automation script based on the scenario as detailed in the question.
+•	The script can be written in any language (preferably using .NET) and using any tools.
+•	Once the script successfully run, please upload the script along with the report in candidate’s own git page.
+•	AI generated script is not allowed for this assessment.
+Q1:
+•	 Navigate to https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login.
+•	Login as Bank Manager and create customers as below:
+First Name	Last Name	Postcode
+Christopher	Connely	L789C349
+Frank	Christopher	A897N450
+Christopher	Minka	M098Q585
+Connely	Jackson	L789C349
+Jackson	Frank	L789C349
+Minka	Jackson	A897N450
+Jackson	Connely	L789C349
+
+•	Go to Customers Tab ,Verify all the customers are inserted in the table.
+•	Delete specific customers122:
+
+First Name	Last Name	Postcode
+Jackson	Frank	L789C349
+Christopher	Connely	L789C349
+
+
+
+
+ 
